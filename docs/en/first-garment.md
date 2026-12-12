@@ -214,7 +214,7 @@ If frames were retained, they are in the adjacent **AC9_ClothSim_jobs** folder. 
 
 ## Other starting points {#other-starts}
 
-- **Your own avatar:** save the .blend containing it and choose its body mesh in the Body panel. Use an upright body facing **−Y**.
+- **[Your own avatar](features/avatar.md):** save the .blend containing it and choose its body mesh in the Body panel. Use an upright body facing **−Y**.
 - **An existing pattern:** see the BOM, DXF, SVG, and mesh import options in [Setup](features/setup.md). Check or add [seams](features/seams.md) according to the import method.
 
 If you get stuck, see [Troubleshooting](troubleshooting.md).
